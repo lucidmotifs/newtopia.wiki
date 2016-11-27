@@ -13,3 +13,7 @@ Welcome to the newtopia development wiki!
 * Science
 * Honour System
 * Communication
+
+### Concepts:
+
+* [Trade Routes](https://github.com/lucidmotifs/newtopia/wiki/Trade_Routes)

@@ -12,4 +12,10 @@ Greek needs more than just science. Potentially just an 'all rounder' style (but
 
 African could be speed - Numidian Cavalry (no war horses needed, etc.)
 
+Egypt - blackops.
+
+Huns / Slavs - unique. No houses, no exploring, weaker buildings - weak defensively but army never 'out'
+
+Greek - science and efficiency bonus. Army can work buildings, thieves and mages more effective defensively.
+
 A race theme such as this lends itself more to a name based on 'Antiquity'.

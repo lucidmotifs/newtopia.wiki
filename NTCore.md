@@ -1,4 +1,4 @@
-## NTCore
+_This is purely an idea for the future. It would allow us to separate game specific objects such as Kingdoms, Provinces etc. from the meta stuff like rules. It would also allow us to work with the meta stuff separately when performing actions from newtopia server application._
 
 NtCore is the underlying framework of the game. It determines all the games rules and allows anything about the game to be changed via the Admin screen.
 

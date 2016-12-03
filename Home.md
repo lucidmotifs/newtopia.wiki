@@ -10,9 +10,10 @@ Welcome to the newtopia development wiki!
 * Thievery
 * Magic
 * Building
-* Science
+* [Science](https://github.com/lucidmotifs/newtopia/wiki/Science)
 * Honour System
 * Communication
+* [Civics](https://github.com/lucidmotifs/newtopia/wiki/Civics)
 
 ### Concepts:
 

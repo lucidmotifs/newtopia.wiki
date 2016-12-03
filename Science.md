@@ -1,0 +1,5 @@
+Science should be invested as part of your expenses, with certain focus given to different fields. These fields should include: Military, Infrastructure, Thievery, Magic and Money. Inside these fields there should be milestones. Once enough science has been invested in a field, a milestone is reach and can be selected.
+
+These milestones can be, for example, thievery: defense focus (greatly improves defensive against ops - no offense bonus). Others in this field could be, intel improvement (improves success and accuracy of intel grabbing. Other more offensive options can exist as well, then other more utility - like Thief Dens producing thieves each hours, or housing thieves (so your TPA doesn't hurt your population as much).
+
+Science as an investment acts as a slider for your economy. It takes a portion of your income and then invests it the way your science window is set up.
